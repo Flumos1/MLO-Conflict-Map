@@ -1,0 +1,158 @@
+{
+  "source": "MLO-core/data/pilot/monitor_2026.json",
+  "protocol": "core/lanmil/monitor.py",
+  "n_indicators": 73,
+  "pairs_total": 780,
+  "evaluation": {
+    "incidence": {
+      "M0": {
+        "logscore": -227.9247520661374,
+        "auc": 0.5454289541633501,
+        "n": 5460,
+        "positives": 38
+      },
+      "M1": {
+        "logscore": -66.65232477681289,
+        "auc": 0.9620648818653051,
+        "n": 5460,
+        "positives": 38
+      },
+      "M2": {
+        "logscore": -68.61136587731833,
+        "auc": 0.9750334892931333,
+        "n": 5460,
+        "positives": 38
+      }
+    },
+    "onset": {
+      "M0": {
+        "logscore": -61.39410512626419,
+        "auc": 0.3571807529064403,
+        "n": 5427,
+        "positives": 8
+      },
+      "M1": {
+        "logscore": -51.49714931736979,
+        "auc": 0.7455711385864551,
+        "n": 5427,
+        "positives": 8
+      },
+      "M2": {
+        "logscore": -55.86964008352121,
+        "auc": 0.7382589038568002,
+        "n": 5427,
+        "positives": 8
+      }
+    }
+  },
+  "top": [
+    {
+      "pair": "RUS-UKR",
+      "name": "RUS-UKR",
+      "p": 99.2,
+      "dist": 757,
+      "hist": 10,
+      "contig": true,
+      "ally": false
+    },
+    {
+      "pair": "IND-PAK",
+      "name": "IND-PAK",
+      "p": 96.8,
+      "dist": 685,
+      "hist": 6,
+      "contig": true,
+      "ally": false
+    },
+    {
+      "pair": "COD-RWA",
+      "name": "COD-RWA",
+      "p": 96.7,
+      "dist": 1658,
+      "hist": 5,
+      "contig": true,
+      "ally": false
+    },
+    {
+      "pair": "IRN-ISR",
+      "name": "IRN-ISR",
+      "p": 95.0,
+      "dist": 1559,
+      "hist": 8,
+      "contig": false,
+      "ally": false
+    },
+    {
+      "pair": "AFG-PAK",
+      "name": "AFG-PAK",
+      "p": 94.1,
+      "dist": 378,
+      "hist": 2,
+      "contig": true,
+      "ally": false
+    },
+    {
+      "pair": "IRN-USA",
+      "name": "IRN-USA",
+      "p": 87.9,
+      "dist": 10178,
+      "hist": 6,
+      "contig": false,
+      "ally": false
+    },
+    {
+      "pair": "KHM-THA",
+      "name": "KHM-THA",
+      "p": 82.6,
+      "dist": 536,
+      "hist": 1,
+      "contig": true,
+      "ally": false
+    },
+    {
+      "pair": "PRK-UKR",
+      "name": "PRK-UKR",
+      "p": 69.3,
+      "dist": 7104,
+      "hist": 2,
+      "contig": false,
+      "ally": false
+    },
+    {
+      "pair": "ARM-AZE",
+      "name": "ARM-AZE",
+      "p": 21.4,
+      "dist": 454,
+      "hist": 6,
+      "contig": true,
+      "ally": false
+    },
+    {
+      "pair": "ERI-ETH",
+      "name": "ERI-ETH",
+      "p": 3.6,
+      "dist": 701,
+      "hist": 1,
+      "contig": true,
+      "ally": false
+    },
+    {
+      "pair": "CHN-IND",
+      "name": "CHN-IND",
+      "p": 2.5,
+      "dist": 3780,
+      "hist": 1,
+      "contig": true,
+      "ally": false
+    },
+    {
+      "pair": "KOR-PRK",
+      "name": "KOR-PRK",
+      "p": 1.0,
+      "dist": 195,
+      "hist": 0,
+      "contig": true,
+      "ally": false
+    }
+  ]
+}
